@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "8d5ec969ea61f86e549eee39e97da6a5c3026f94",
+    "author": "Steffi LaZerte <sel@steffilazerte.ca>",
+    "time": "2026-12-08T15:52:13Z",
+    "files": 5,
+    "merge": false,
+    "message": "Don't assume GH if we have more than one option when non-interactive\n"
+  },
+  "repo": "https://github.com/ropensci-org/monarch",
+  "pkg": "monarch",
+  "time": "2026-12-08T17:12:06Z"
+}
